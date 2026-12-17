@@ -1,0 +1,414 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-18T01:46:20",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.9",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/08d98536-0f1e-427c-92d6-cff32ad10e15",
+            "violations": [
+                {
+                    "description": "Input Power pin not driven by any Output Power pins",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR01 Pin 1 [Power input, Line]",
+                            "pos": {
+                                "x": 55.88,
+                                "y": 203.2
+                            },
+                            "uuid": "606f0060-69fb-451c-9e8d-a212769bb137"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "Input Power pin not driven by any Output Power pins",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR06 Pin 1 [Power input, Line]",
+                            "pos": {
+                                "x": 114.3,
+                                "y": 152.4
+                            },
+                            "uuid": "e34507d4-481e-4a2e-9093-28ff702f522a"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "Input Power pin not driven by any Output Power pins",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR010 Pin 1 [Power input, Line]",
+                            "pos": {
+                                "x": 120.65,
+                                "y": 82.55
+                            },
+                            "uuid": "250d476c-ed38-4121-9b97-dfafaa54a4cd"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "Symbol 'C_Small' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C1 [C_Small]",
+                            "pos": {
+                                "x": 137.16,
+                                "y": 88.9
+                            },
+                            "uuid": "945f3408-f28d-4bd1-8648-677d899bdb71"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Unconnected wire endpoint",
+                    "items": [
+                        {
+                            "description": "Horizontal Wire, length 22.86 mm",
+                            "pos": {
+                                "x": 114.3,
+                                "y": 175.26
+                            },
+                            "uuid": "2a135c04-b6cb-4036-bb96-9cec9eb008be"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "unconnected_wire_endpoint"
+                },
+                {
+                    "description": "Unconnected wire endpoint",
+                    "items": [
+                        {
+                            "description": "Horizontal Wire, length 22.86 mm",
+                            "pos": {
+                                "x": 114.3,
+                                "y": 238.76
+                            },
+                            "uuid": "9355df1f-6396-4ee6-a2cf-ded050fb51a2"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "unconnected_wire_endpoint"
+                },
+                {
+                    "description": "Symbol 'C_Small' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C2 [C_Small]",
+                            "pos": {
+                                "x": 148.59,
+                                "y": 88.9
+                            },
+                            "uuid": "5ef00037-92c3-4c8e-85b8-d1d63531b23c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C_Small' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C3 [C_Small]",
+                            "pos": {
+                                "x": 160.02,
+                                "y": 88.9
+                            },
+                            "uuid": "2a4a848a-e207-4550-a621-378f3bfe0bfe"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Unconnected wire endpoint",
+                    "items": [
+                        {
+                            "description": "Horizontal Wire, length 11.43 mm",
+                            "pos": {
+                                "x": 186.69,
+                                "y": 255.27
+                            },
+                            "uuid": "79770fcd-836f-413e-b9c3-ebedf8ae09e5"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "unconnected_wire_endpoint"
+                },
+                {
+                    "description": "Unconnected wire endpoint",
+                    "items": [
+                        {
+                            "description": "Horizontal Wire, length 11.43 mm",
+                            "pos": {
+                                "x": 186.69,
+                                "y": 257.81
+                            },
+                            "uuid": "1d54e302-3541-4741-8f67-b5c1610291aa"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "unconnected_wire_endpoint"
+                },
+                {
+                    "description": "Unconnected wire endpoint",
+                    "items": [
+                        {
+                            "description": "Horizontal Wire, length 11.43 mm",
+                            "pos": {
+                                "x": 186.69,
+                                "y": 260.35
+                            },
+                            "uuid": "23f03b23-c258-48a3-8280-fcad8dd423a0"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "unconnected_wire_endpoint"
+                },
+                {
+                    "description": "Symbol 'C_Small' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C4 [C_Small]",
+                            "pos": {
+                                "x": 187.96,
+                                "y": 163.83
+                            },
+                            "uuid": "b94247e5-bc64-49d8-ae67-a702b2023297"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Both INDICATOR_L and MISO are attached to the same items; INDICATOR_L will be used in the netlist",
+                    "items": [
+                        {
+                            "description": "Label 'INDICATOR_L'",
+                            "pos": {
+                                "x": 125.73,
+                                "y": 175.26
+                            },
+                            "uuid": "6adc9a0b-7d19-4e93-9472-6401e5d916c4"
+                        },
+                        {
+                            "description": "Label 'MISO'",
+                            "pos": {
+                                "x": 191.77,
+                                "y": 255.27
+                            },
+                            "uuid": "39e66b3a-383c-49a8-9fa2-737a0702c0c7"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "multiple_net_names"
+                },
+                {
+                    "description": "Symbol 'C_Small' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C5 [C_Small]",
+                            "pos": {
+                                "x": 210.82,
+                                "y": 88.9
+                            },
+                            "uuid": "9c20a42c-bd58-439b-834f-e59098c73214"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library ''",
+                    "items": [
+                        {
+                            "description": "Symbol L1 [SDCL1V3015-150M-R]",
+                            "pos": {
+                                "x": 218.44,
+                                "y": 86.36
+                            },
+                            "uuid": "4dc62e7e-30a6-4fff-9b08-2c5377522bc6"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "Unconnected wire endpoint",
+                    "items": [
+                        {
+                            "description": "Horizontal Wire, length 11.43 mm",
+                            "pos": {
+                                "x": 210.82,
+                                "y": 257.81
+                            },
+                            "uuid": "07b2a6d9-1f63-49b7-896b-eb05cdfa6a44"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "unconnected_wire_endpoint"
+                },
+                {
+                    "description": "Both INDICATOR_R and SCK are attached to the same items; INDICATOR_R will be used in the netlist",
+                    "items": [
+                        {
+                            "description": "Label 'INDICATOR_R'",
+                            "pos": {
+                                "x": 237.49,
+                                "y": 181.61
+                            },
+                            "uuid": "0069b99c-2712-4a38-a0e7-327f7d7effe6"
+                        },
+                        {
+                            "description": "Label 'SCK'",
+                            "pos": {
+                                "x": 227.33,
+                                "y": 181.61
+                            },
+                            "uuid": "1873b7f0-572f-4e42-9e29-51f322520440"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "multiple_net_names"
+                },
+                {
+                    "description": "Unconnected wire endpoint",
+                    "items": [
+                        {
+                            "description": "Horizontal Wire, length 19.05 mm",
+                            "pos": {
+                                "x": 218.44,
+                                "y": 176.53
+                            },
+                            "uuid": "093c2629-e326-42ee-b33e-5884b7909aee"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "unconnected_wire_endpoint"
+                },
+                {
+                    "description": "Unconnected wire endpoint",
+                    "items": [
+                        {
+                            "description": "Horizontal Wire, length 19.05 mm",
+                            "pos": {
+                                "x": 218.44,
+                                "y": 184.15
+                            },
+                            "uuid": "29ed8080-4bcc-4815-b084-94ec6764746d"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "unconnected_wire_endpoint"
+                },
+                {
+                    "description": "Unconnected wire endpoint",
+                    "items": [
+                        {
+                            "description": "Horizontal Wire, length 19.05 mm",
+                            "pos": {
+                                "x": 218.44,
+                                "y": 186.69
+                            },
+                            "uuid": "ad6612b2-0e81-432b-85a6-b518f30f426b"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "unconnected_wire_endpoint"
+                },
+                {
+                    "description": "Symbol 'C_Small' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C6 [C_Small]",
+                            "pos": {
+                                "x": 245.11,
+                                "y": 195.58
+                            },
+                            "uuid": "a9127117-f0f0-40dd-a01d-e4fac4290245"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C_Small' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C7 [C_Small]",
+                            "pos": {
+                                "x": 255.27,
+                                "y": 90.17
+                            },
+                            "uuid": "9e0b9f23-371f-4fe1-84ca-6649dea3832d"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C_Small' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C8 [C_Small]",
+                            "pos": {
+                                "x": 266.7,
+                                "y": 90.17
+                            },
+                            "uuid": "732d42e2-26b1-4ebb-afb6-4694fba4b31f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C_Small' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C9 [C_Small]",
+                            "pos": {
+                                "x": 278.13,
+                                "y": 90.17
+                            },
+                            "uuid": "456bc27f-df8d-4893-8507-96f075e44240"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                }
+            ]
+        }
+    ],
+    "source": "DRL control.kicad_sch"
+}
