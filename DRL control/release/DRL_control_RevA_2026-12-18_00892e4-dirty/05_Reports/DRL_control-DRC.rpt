@@ -1,0 +1,148 @@
+** Drc report for DRL control.kicad_pcb **
+** Created on 2026-12-18T02:33:08 **
+** Report includes: Errors, Warnings, Exclusions **
+
+** Found 28 DRC violations **
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error (excluded)
+    @(133.4200 mm, 98.5000 mm): Footprint J1
+    @(122.4200 mm, 98.5000 mm): Footprint J2
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error (excluded)
+    @(122.4200 mm, 98.5000 mm): Footprint J2
+    @(111.4200 mm, 98.5000 mm): Footprint J3
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning (excluded)
+    @(119.7600 mm, 102.8500 mm): Segment of J2 on F.Silkscreen
+    @(130.7600 mm, 103.9700 mm): Segment of J1 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning (excluded)
+    @(130.7600 mm, 102.8500 mm): Segment of J1 on F.Silkscreen
+    @(119.7600 mm, 102.8500 mm): Segment of J2 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning (excluded)
+    @(119.7600 mm, 102.8500 mm): Segment of J2 on F.Silkscreen
+    @(108.7600 mm, 102.8500 mm): Segment of J3 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning (excluded)
+    @(119.7600 mm, 102.8500 mm): Segment of J2 on F.Silkscreen
+    @(119.7600 mm, 93.4800 mm): Segment of J3 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning (excluded)
+    @(130.7600 mm, 103.9700 mm): Segment of J1 on F.Silkscreen
+    @(130.7600 mm, 103.9700 mm): Segment of J2 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning (excluded)
+    @(130.7600 mm, 103.9700 mm): Segment of J2 on F.Silkscreen
+    @(133.1200 mm, 103.9700 mm): Segment of J1 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning (excluded)
+    @(119.7600 mm, 93.4800 mm): Segment of J3 on F.Silkscreen
+    @(122.1200 mm, 103.9700 mm): Segment of J2 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning (excluded)
+    @(119.7600 mm, 103.9700 mm): Segment of J3 on F.Silkscreen
+    @(122.1200 mm, 103.9700 mm): Segment of J2 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning (excluded)
+    @(130.7600 mm, 93.4800 mm): Segment of J1 on F.Silkscreen
+    @(130.7600 mm, 93.4800 mm): Segment of J2 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning (excluded)
+    @(119.7600 mm, 93.4800 mm): Segment of J2 on F.Silkscreen
+    @(130.7600 mm, 93.4800 mm): Segment of J1 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning (excluded)
+    @(130.7600 mm, 93.4800 mm): Segment of J2 on F.Silkscreen
+    @(130.7600 mm, 95.1000 mm): Segment of J1 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning (excluded)
+    @(119.7600 mm, 95.1000 mm): Segment of J2 on F.Silkscreen
+    @(130.7600 mm, 95.1000 mm): Segment of J1 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning (excluded)
+    @(130.7600 mm, 103.9700 mm): Segment of J1 on F.Silkscreen
+    @(130.7600 mm, 93.4800 mm): Segment of J2 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning (excluded)
+    @(130.7600 mm, 103.9700 mm): Segment of J1 on F.Silkscreen
+    @(119.7600 mm, 93.4800 mm): Segment of J2 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning (excluded)
+    @(130.7600 mm, 103.9700 mm): Segment of J1 on F.Silkscreen
+    @(119.7600 mm, 95.1000 mm): Segment of J2 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning (excluded)
+    @(130.7600 mm, 102.8500 mm): Segment of J1 on F.Silkscreen
+    @(130.7600 mm, 93.4800 mm): Segment of J2 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning (excluded)
+    @(130.7600 mm, 93.4800 mm): Segment of J2 on F.Silkscreen
+    @(133.1200 mm, 103.9700 mm): Segment of J1 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning (excluded)
+    @(108.7600 mm, 93.4800 mm): Segment of J3 on F.Silkscreen
+    @(119.7600 mm, 103.9700 mm): Segment of J2 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning (excluded)
+    @(108.7600 mm, 95.1000 mm): Segment of J3 on F.Silkscreen
+    @(119.7600 mm, 103.9700 mm): Segment of J2 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning (excluded)
+    @(119.7600 mm, 103.9700 mm): Segment of J2 on F.Silkscreen
+    @(108.7600 mm, 102.8500 mm): Segment of J3 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning (excluded)
+    @(119.7600 mm, 103.9700 mm): Segment of J2 on F.Silkscreen
+    @(119.7600 mm, 93.4800 mm): Segment of J3 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning (excluded)
+    @(119.7600 mm, 103.9700 mm): Segment of J3 on F.Silkscreen
+    @(119.7600 mm, 103.9700 mm): Segment of J2 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning (excluded)
+    @(119.7600 mm, 93.4800 mm): Segment of J2 on F.Silkscreen
+    @(108.7600 mm, 93.4800 mm): Segment of J3 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning (excluded)
+    @(108.7600 mm, 95.1000 mm): Segment of J3 on F.Silkscreen
+    @(119.7600 mm, 95.1000 mm): Segment of J2 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning (excluded)
+    @(119.7600 mm, 93.4800 mm): Segment of J2 on F.Silkscreen
+    @(119.7600 mm, 93.4800 mm): Segment of J3 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning (excluded)
+    @(119.7600 mm, 93.4800 mm): Segment of J3 on F.Silkscreen
+    @(119.7600 mm, 95.1000 mm): Segment of J2 on F.Silkscreen
+
+** Found 0 unconnected pads **
+
+** Found 6 Footprint errors **
+[footprint_symbol_mismatch]: Footprint attributes don't match symbol: 'Do not populate' settings differ
+    Local override; warning
+    @(108.1700 mm, 24.0000 mm): Footprint H1
+[footprint_symbol_mismatch]: Footprint attributes don't match symbol: 'Do not populate' settings differ
+    Local override; warning
+    @(142.1700 mm, 24.0000 mm): Footprint H2
+[footprint_symbol_mismatch]: Footprint attributes don't match symbol: 'Do not populate' settings differ
+    Local override; warning
+    @(108.1700 mm, 108.0000 mm): Footprint H3
+[footprint_symbol_mismatch]: Footprint attributes don't match symbol: 'Do not populate' settings differ
+    Local override; warning
+    @(142.1700 mm, 108.0000 mm): Footprint H4
+[footprint_symbol_mismatch]: SM_INDU:SDCL1V3015150MR doesn't match footprint given by symbol (SDCL1V3015150MR)
+    Local override; warning
+    @(126.5200 mm, 71.3500 mm): Footprint L1
+[footprint_symbol_mismatch]: Footprint attributes don't match symbol: 'Do not populate' settings differ
+    Local override; warning
+    @(126.5200 mm, 71.3500 mm): Footprint L1
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **
